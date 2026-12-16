@@ -1,7 +1,7 @@
 # Degenerd · FLOP testnet operator
 
 Independent GPU operator on the FLOP testnet. Same handle on GitHub and in the FLOP community chats.
-I run my cards together with a partner operator, and we share our findings openly.
+I compare notes with other operators and share what I find.
 
 - **[FLOP testnet measurements](https://github.com/Degenerd19/flop-testnet-measurements)**: our cards and miner addresses, how we measure G_n against calibration, and a dated journal.
 - **Worker reliability**: we investigate worker issues (sessions, data availability, settlements, transaction handling, calibration), report them upstream with on-chain evidence, and share fixes with other operators. See the [issues we reported on flop-labs/network](https://github.com/flop-labs/network/issues?q=author%3ADegenerd19).
